@@ -16,7 +16,7 @@ This is a resume management API developed in **Go**, using **PostgreSQL** as the
 #### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/cv-manager.git
+git clone https://github.com/my-username/cv-manager.git
 cd cv-manager
 ````
 
